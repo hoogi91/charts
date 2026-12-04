@@ -57,6 +57,7 @@
   },
   "config": {
     "sort-packages": true,
+    "policy": false,
     "vendor-dir": ".Build/vendor",
     "bin-dir": ".Build/bin",
     "allow-plugins": {
