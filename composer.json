@@ -30,7 +30,7 @@
   "require-dev": {
     "bnf/phpstan-psr-container": "^1.0",
     "friendsoftypo3/phpstan-typo3": "^0.9.0",
-    "helhum/typo3-console": "^7.1 || ^8.0",
+    "helhum/typo3-console": "^7.1 || ^8.0 || ^9.0",
     "hoogi91/spreadsheets": "^3.3 || ^4.0",
     "mck89/peast": "^1.13",
     "phpstan/phpstan": "^1.7.15",
